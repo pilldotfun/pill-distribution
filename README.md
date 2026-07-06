@@ -10,7 +10,7 @@ reproducible record of who gets what and why. Claim at **https://pill.fun**.
 | Total allocated | **792,121,613 PILL** (of the 793,100,000 bonding-curve supply) |
 | Recipients | **1,138,973 wallets** |
 | Merkle root | `dqt4FDDClzw30QWfjgpzFKhXj6cKBTl50/l/g4s4YZM=` (base64, 32 bytes) |
-| Claim program | [`mERKcfxMC5SqJn4Ld4BUris3WKZZ1ojjWJ3A3J5CKxv`](https://solscan.io/account/mERKcfxMC5SqJn4Ld4BUris3WKZZ1ojjWJ3A3J5CKxv) — Jito merkle-distributor, audited, upgrade authority burned (immutable) |
+| Claim program | [`45CwCAHJ9WzrfUXmH2bwgT9oJwnNg8MTQZ2Go4MexGT4`](https://solscan.io/account/45CwCAHJ9WzrfUXmH2bwgT9oJwnNg8MTQZ2Go4MexGT4) — Jito's audited merkle-distributor design, ported to Token-2022; upgrade authority burned (immutable) |
 | Claim window | 30 days from launch; unclaimed tokens are clawed back on-chain |
 
 ## Eligibility
@@ -58,6 +58,13 @@ The proof files themselves (1.2 GB, 3,365 shards) are served publicly at
 
 ## Trust model
 
-There isn't one. The claim program is immutable and was not written or deployed by us.
-The root fixes every allocation. This repository lets anyone recompute everything.
+There isn't one you have to take on faith. The claim program is
+[Jito's audited merkle-distributor](https://github.com/jito-foundation/distributor) design,
+ported to the Token-2022 standard (pump.fun's mint standard) with no change to the claim,
+verification, or clawback logic. Its upgrade authority is **burned** — the code can never be
+changed, by anyone, including us. The merkle root fixes every allocation; a wallet not on the
+published list cannot be paid, and no amount can be altered without changing the root. Unclaimed
+tokens return to the project wallet automatically after the 30-day window. This repository lets
+anyone recompute everything from scratch.
+
 No promises, only proofs.
