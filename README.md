@@ -44,7 +44,7 @@ Wallets on both legs receive both amounts in a single claim.
   branch = `H(0x01 || min(a,b) || max(a,b))`)
 
 The proof files themselves (1.2 GB, 3,365 shards) are served publicly at
-`https://pub-5958c8611d9a432ebabe317e7452f757.r2.dev/v2/<first-2-chars-of-address>.json`
+`https://pub-5958c8611d9a432ebabe317e7452f757.r2.dev/v3/<first-2-chars-of-address>.json`
 (uppercase letters are followed by `_` in filenames).
 
 ## Verify it yourself
