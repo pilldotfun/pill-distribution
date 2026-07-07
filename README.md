@@ -8,8 +8,8 @@ reproducible record of who gets what and why. Claim at **https://pill.fun**.
 | | |
 |---|---|
 | Total allocated | **792,121,613 PILL** (of the 793,100,000 bonding-curve supply) |
-| Recipients | **1,138,973 wallets** |
-| Merkle root | `dqt4FDDClzw30QWfjgpzFKhXj6cKBTl50/l/g4s4YZM=` (base64, 32 bytes) |
+| Recipients | **1,136,728 wallets** |
+| Merkle root | `xl87W6XWlEtSuIzGbSIIg31qU+dcPrcFprLDoazTenw=` (base64, 32 bytes) |
 | Claim program | [`45CwCAHJ9WzrfUXmH2bwgT9oJwnNg8MTQZ2Go4MexGT4`](https://solscan.io/account/45CwCAHJ9WzrfUXmH2bwgT9oJwnNg8MTQZ2Go4MexGT4) — Jito's audited merkle-distributor design, ported to Token-2022; upgrade authority burned (immutable) |
 | Claim window | 30 days from launch; unclaimed tokens are clawed back on-chain |
 
@@ -51,7 +51,7 @@ The proof files themselves (1.2 GB, 3,365 shards) are served publicly at
 
 1. Recompute any wallet's proof against the root: fetch its shard, hash per the algorithm
    above (`verify_proofs.py` does this for a random sample plus known wallets).
-2. Check that `allocations.csv` sums to 792,121,613 and contains 1,138,973 rows.
+2. Check that `allocations.csv` sums to 792,121,613 and contains 1,136,728 rows.
 3. At launch: read the distributor account on-chain and confirm its root equals the one
    above. The program recomputes every proof at claim time — an allocation not in this
    list cannot be paid, and no allocation can be altered without changing the root.
